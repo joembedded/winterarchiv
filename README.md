@@ -1,6 +1,12 @@
 # Winterarchiv
 
+![Der Nordturm aus dem Winterarchiv](assets/nordturm.webp)
+
 Die statische GEOprecision-Chronik ist auf [Deutsch](index.html) und [Englisch](en.html) verfügbar. Jede Fassung hat eine eigene Lesung und verweist im Seitenkopf auf die andere Sprache. Die Manuskripte liegen unter [Deutsch](dallas_chronik/dallas_chronik.md) und [Englisch](dallas_chronik/dallas_chronicle.en.md).
+
+## Online lesen und hören
+
+Die [deutsche Fassung](https://flexgate.org/winterarchiv/) und die [englische Fassung](https://flexgate.org/winterarchiv/en.html) enthalten das lauffähige Hörbuch. Das [DS18B20-Datenblatt (PDF)](https://www.analog.com/media/en/technical-documentation/data-sheets/ds18b20.pdf) ist ebenfalls verfügbar.
 
 ## Öffnen und veröffentlichen
 
