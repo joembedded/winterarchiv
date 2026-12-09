@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111a19">
+  <meta name="description" content="Dallas – Eine Reisebeschreibung. Dreißig Jahre Temperaturmessketten bei GEOprecision, als Chronik zum Lesen und als Hörbuch.">
+  <title>Dallas – Eine Reisebeschreibung · Winterarchiv</title>
+  <link rel="alternate" hreflang="de" href="index.html">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="icon" href="assets/signet.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/archiv.css">
+  <script defer src="assets/player.js"></script>
+</head>
+<body id="anfang">
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="book" viewBox="0 0 24 24"><path d="M12 6C8.5 4 5 4 2.5 5v14c3-1 6-1 9.5 1 3.5-2 6.5-2 9.5-1V5C19 4 15.5 4 12 6Zm0 0v14"/></symbol>
+    <symbol id="headphones" viewBox="0 0 24 24"><path d="M4 13v-2a8 8 0 0 1 16 0v2M4 12h3v7H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 1-2Zm16 0h-3v7h2a2 2 0 0 0 2-2v-3a2 2 0 0 0-1-2Z"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M7 3.8 21 12 7 20.2Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 4h5v16H5zm9 0h5v16h-5z"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-6-6 6 6 6-6"/></symbol>
+  </svg>
+  <a class="skip" href="#chronik">Zum Lesetext</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <div class="brand"><img src="assets/signet.svg" width="37" height="37" alt=""><span><a href="#anfang">Winterarchiv</a><small><a href="https://geo-precision.com">GEOprecision</a></small></span></div>
+      <nav aria-label="Hauptnavigation">
+        <a href="#chronik"><svg class="icon"><use href="#book"/></svg>Chronik</a>
+        <a href="#hoerbuch"><svg class="icon"><use href="#headphones"/></svg>Hörbuch</a>
+        <a class="lang-link" href="en.html" hreflang="en" lang="en" title="English edition">English</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="titel">
+      <div class="wrap hero-inner">
+        <p class="rubric hero-rubric">Aus der Technikgeschichte</p>
+        <h1 id="titel">Dallas <em><span class="sr">– </span>Eine Reisebeschreibung</em></h1>
+        <p class="subtitle">Eine winterliche Chronik aus dreißig Jahren Messketten-Schmiedekunst</p>
+        <div class="hero-actions">
+          <a class="listen" id="hero-play" href="#hoerbuch"><svg class="icon"><use href="#play"/></svg><span>Geschichte anhören</span></a>
+          <a class="read" href="#chronik">Chronik lesen <svg class="icon"><use href="#down"/></svg></a>
+        </div>
+      </div>
+    </section>
+    <div class="wrap">
+      <section id="hoerbuch" class="player" aria-labelledby="hoerbuch-titel">
+        <div class="record">
+          <div class="jacket" aria-hidden="true"><span>Dallas</span></div>
+          <div><p class="rubric"><svg class="icon"><use href="#headphones"/></svg>Das Hörbuch</p>
+            <h2 id="hoerbuch-titel">Dallas – Eine Reisebeschreibung</h2>
+            <p class="credit">KI-Lesung mit Flitz · OpenAI</p></div>
+        </div>
+        <div class="deck">
+          <audio id="audio" controls preload="metadata" aria-label="Hörbuch Dallas" src="assets/dallas-eine-reisebeschreibung.mp3?v=78031b6b76"></audio>
+          <div id="controls" hidden>
+            <div class="transport">
+              <button id="toggle" class="round" type="button" aria-label="Hörbuch abspielen"><svg class="icon"><use href="#play"/></svg></button>
+              <div class="timeline">
+                <label class="sr" for="seek">Hörposition</label>
+                <input type="range" id="seek" min="0" max="573.721" step=".1" value="0">
+                <div class="times"><span id="elapsed">0:00</span><span id="duration">9:33</span></div>
+              </div>
+              <select id="speed" aria-label="Wiedergabetempo" title="Wiedergabetempo"><option value=".85">0,85×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select>
+            </div>
+          </div>
+          <p id="status" role="status"></p>
+        </div>
+        <a class="download" href="assets/dallas-eine-reisebeschreibung.mp3?v=78031b6b76" download title="MP3 herunterladen" aria-label="MP3 herunterladen"><svg class="icon"><use href="#download"/></svg></a>
+      </section>
+      <div class="reading-grid">
+        <aside>
+          <nav class="contents" aria-labelledby="inhalt"><h2 class="rubric" id="inhalt"><svg class="icon"><use href="#book"/></svg> In dieser Chronik</h2>
+            <ol>
+              <li><a href="#chronik"><span>◇</span>Vorwort</a></li>
+              <li><a href="#the-good"><span>I</span>The Good</a></li>
+              <li><a href="#the-bad"><span>II</span>The Bad</a></li>
+              <li><a href="#the-ugly"><span>III</span>The Ugly</a></li>
+              <li><a href="#ausblick"><span>IV</span>Der Aufbruch ins Platin-Zeitalter</a></li>
+            </ol>
+            <a class="sources-link" href="#quellen">Quellen und Literatur <span aria-hidden="true">↓</span></a>
+          </nav>
+        </aside>
+        <article class="story" aria-label="Lesefassung">
+<section id="chronik" aria-labelledby="titel-chronik">
+<div class="section-top"><p class="rubric">Lesefassung</p></div>
+<h2 id="titel-chronik">Vorwort des Chronisten</h2>
+<blockquote>
+<p>In ungewohnter Gestalt tritt dieser Bericht vor euch, doch ruht er auf strenger Recherche. Ein besonderes wissenschaftliches Informationserlebnis wünscht euch:<br />
+<em>euer Chronist vom Winter-Archiv.</em></p>
+</blockquote>
+
+<p class="opening">Vor etwa dreißig Wintern, in den Werkstätten von <strong><a href="https://geo-precision.com">GEOprecision</a></strong>, unserer Gilde der Temperaturmessketten-Schmiede, war das Messen der Kälte noch ein mühsames Handwerk. Tief in Permafrost-Bohrlöchern, unter Gletschern, in Seen und Deichen galt es, der Erde Schicht für Schicht ihre feinsten Temperaturprofile zu entreißen<sup>[<a href="#quelle-10" aria-label="Quelle 10">10</a>]</sup>. Lange Zeit hatten schwere analoge Leitungen das Bild bestimmt, auf denen schwache Signale gegen Leitungswiderstände und korrodierte Kontakte kämpfen mussten. Doch dann trat ein kleiner, unscheinbarer Wanderer in schwarzem Gewand an unser winterliches Lagerfeuer – ein Gefährte, der unsere Arbeit für Jahrzehnte prägen sollte. Wie in den großen Legenden der Grenzlande entpuppte sich diese Reise jedoch nicht als geradliniges Märchen, sondern als ein Epos mit drei Gesichtern: <strong>The Good, The Bad and The Ugly</strong><sup>[<a href="#quelle-9" aria-label="Quelle 9">9</a>]</sup>.</p>
+</section>
+<section id="the-good" aria-labelledby="titel-the-good">
+<div class="section-top"><p class="rubric">Kapitel I</p><button type="button" class="chapter-play" data-time="85.565" aria-label="The Good – Der geniale Außenseiter ab hier anhören" hidden><svg class="icon"><use href="#headphones"/></svg>Ab hier anhören</button></div>
+<h2 id="titel-the-good">The Good<small><span class="sr"> – </span>Der geniale Außenseiter</small></h2>
+<p>Am Anfang stand das Gute, und sein Name war <strong>DS1820</strong>. Ein genialer Außenseiter aus einer fernen Kristallschmiede, dem Hause „Dallas Semiconductor“, der mit kühner Eleganz die alten Regeln brach<sup>[<a href="#quelle-1" aria-label="Quelle 1">1</a>]</sup>. Statt analoge Spannungen über endlose Kabel zu flüstern, kam er mit einem einzigen Datenfaden aus – dem 1-Wire-Bus – und prägte die Temperatur noch in seinem eigenen Kristallherzen in unverfälschbare digitale Zeichen. Keine Kabellänge und kein rauer Steckkontakt konnten seiner Botschaft mehr etwas anhaben.</p>
+<p>Viele glückliche Winter lang begleitete uns der kleine DS1820 hinaus in Frost und Eis, und wir fuhren glänzende Erfolge mit ihm ein. Selbst die gelehrten Chronisten aus dem tiefen Sibirien – die Forscher der fernen TUSUR-Akademie – setzten dem Gefährten in einer über zweijährigen Langzeitstudie ein Denkmal<sup>[<a href="#quelle-6" aria-label="Quelle 6">6</a>]</sup>. Zwei dicht beieinander liegende Sensoren wichen über all die Monate hinweg nicht mehr als die letzten drei winzigen Ziffernschritte voneinander ab, während ihr systematischer Fehler unbeirrt verharrte<sup>[<a href="#quelle-6" aria-label="Quelle 6">6</a>]</sup>. So taugte der bescheidene Wanderer als echtes Präzisionsinstrument mit unter 0,1 °C Abweichung – weit feiner als die vorsichtigen 0,5 °C seiner Schöpfer<sup>[<a href="#quelle-6" aria-label="Quelle 6">6</a>]</sup>. Eine goldene Zeit schien angebrochen.</p>
+</section>
+<section id="the-bad" aria-labelledby="titel-the-bad">
+<div class="section-top"><p class="rubric">Kapitel II</p><button type="button" class="chapter-play" data-time="186.036" aria-label="The Bad – Risse im Kristall und ein Flickenteppich ab hier anhören" hidden><svg class="icon"><use href="#headphones"/></svg>Ab hier anhören</button></div>
+<h2 id="titel-the-bad">The Bad<small><span class="sr"> – </span>Risse im Kristall und ein Flickenteppich</small></h2>
+<p>Doch jeder lange Wintermarsch offenbart irgendwann die Schattenseiten der Weggefährten. Unmerklich schlich sich <strong>The Bad</strong> in unsere Chroniken ein. Einzelne Sensoren begannen auszureißen, ihre Genauigkeit geriet ins Zwielicht, und in unseren Werkstätten entbrannte eine fieberhafte Spurensuche.</p>
+<p>War es ein verborgenes inneres Feuer, das die kleinen Gesellen in die Irre führte? Die Frage der <strong>Eigenerwärmung</strong> ließ uns nicht mehr ruhen. Ein Gedankenexperiment machte den Verdacht greifbar: In einem einzelnen, ideal isolierten Kubikzentimeter Wasser bei 1 °C erwärmt ein Sensor, der alle dreißig Sekunden für eine Sekunde erwacht und rund vier Milliwatt abgibt (bei typisch 1 mA bis 1,5 mA an 3,6 V<sup>[<a href="#quelle-5" aria-label="Quelle 5">5</a>]</sup>), allmählich genau jene Kälte, die er unverfälscht bezeugen sollte. Spätere Untersuchungen im arktischen Eis bestätigten die Spur: Bei rastloser Abfrage im Sekundentakt heizte sich der Chip um bis zu 0,06 °C selbst auf und bewahrte erst bei zehn Sekunden Ruhepause wieder kühlen Kopf<sup>[<a href="#quelle-7" aria-label="Quelle 7">7</a>]</sup>.</p>
+<p>Aber bald erkannten wir eine noch unbequemere Wahrheit: Unser treuer Begleiter war in Wirklichkeit kein einzelner Gefährte, sondern ein <strong>Flickenteppich</strong> aus wandelnden Gestalten. Und nach rund einem Jahrzehnt hatten seine Geschwister <strong>DS18S20</strong> und <strong>DS18B20</strong> seinen Platz eingenommen – sie sprachen zwar dieselbe 1-Wire-Zunge, trugen aber ein völlig neues Herz in sich<sup>[<a href="#quelle-1" aria-label="Quelle 1">1</a>, <a href="#quelle-2" aria-label="Quelle 2">2</a>]</sup>. In einem ungewöhnlich offenen Sendschreiben hatte das Haus Dallas enthüllt, weshalb der Urvater weichen musste: Mechanische Spannungen im Silizium verzerrten seine Oszillatoren; Feuchtigkeit und die Hitze der Lötöfen konnten seinen inneren Kompass verstellen, ein Logikfehler ermöglichte plötzliche Sprünge<sup>[<a href="#quelle-1" aria-label="Quelle 1">1</a>]</sup>.</p>
+<p>Fortan arbeiteten die Nachfolger mit einer Bandabstands-Schaltung und einem Sigma-Delta-Wandler<sup>[<a href="#quelle-1" aria-label="Quelle 1">1</a>, <a href="#quelle-2" aria-label="Quelle 2">2</a>]</sup>. Immer mehr Pergamente und Applikationsschriften füllten unsere Regale – doch die Ruhe trügte. Die Schrift AN247 verzeichnete einen neuen Spuk: In der Revision B7 konnte der Sensor beim Einschalten seine Kalibrierdaten verlieren und im Extremfall irre Werte verkünden – ein Fluch, der erst mit Revision C4 gebannt wurde<sup>[<a href="#quelle-3" aria-label="Quelle 3">3</a>, <a href="#quelle-4" aria-label="Quelle 4">4</a>]</sup>. Und während manches offen in die Annalen einging, blieb anderes im Dunkeln: Ab dem Herbst 2016 veränderten sich bei originalen DS18B20 plötzlich die verborgenen Trim2-Abgleichwerte, obwohl außen noch immer dieselbe vertraute Rune „C4“ prangte<sup>[<a href="#quelle-8" aria-label="Quelle 8">8</a>]</sup>.</p>
+</section>
+<section id="the-ugly" aria-labelledby="titel-the-ugly">
+<div class="section-top"><p class="rubric">Kapitel III</p><button type="button" class="chapter-play" data-time="377.372" aria-label="The Ugly – Die Schattenarmee der Doppelgänger ab hier anhören" hidden><svg class="icon"><use href="#headphones"/></svg>Ab hier anhören</button></div>
+<h2 id="titel-the-ugly">The Ugly<small><span class="sr"> – </span>Die Schattenarmee der Doppelgänger</small></h2>
+<p>Als wäre die Sippe nicht längst verworren genug gewesen, tauchten schließlich dunkle Gestalten aus dem Osten auf – <strong>The Ugly</strong>. Über die Handelswege strömte eine Flut von <strong>Klonen aus dem Reich der Mitte</strong> auf den Markt<sup>[<a href="#quelle-8" aria-label="Quelle 8">8</a>]</sup>. Sie trugen die Namen der echten Sippe wie geraubte Wappen, doch oft nur bloßer Aufdruck statt feiner Laser-Inschrift zierte ihre Hüllen<sup>[<a href="#quelle-8" aria-label="Quelle 8">8</a>]</sup>. Ein beharrlicher Chronist brach über tausend dieser Wesen auf und legte ein Schattenreich aus über sieben Klon-Familien frei<sup>[<a href="#quelle-8" aria-label="Quelle 8">8</a>]</sup>. Manche zogen im parasitären Betrieb die Datenleitung in den Abgrund, andere übersäten Messreihen mit Rauschen und Fehlern<sup>[<a href="#quelle-8" aria-label="Quelle 8">8</a>]</sup>.</p>
+<p>Um das Jahr 2017 befanden die Werkstätten von <strong><a href="https://geo-precision.com">GEOprecision</a></strong> diese Geschichte endgültig zu unübersichtlich, zu verworren und zu kritisch geworden. Zu viele unsichtbare Revisionen, zu viele Doppelgänger, zu viele Geheimnisse unter einem kleinen schwarzen Mäntelchen mit 3 silbernen Beinchen. Wir blickten ein letztes Mal dankbar auf die vielen Winter zurück – und verabschiedeten uns von den Gefährten.</p>
+<blockquote>
+<p><strong>Und hier endete unsere gemeinsame Reise mit den Gefährten aus dem Hause Dallas. Und wir sind nun umgestiegen und blicken auf zu neuen Zielen, zu Platin.</strong></p>
+</blockquote>
+</section>
+<section id="ausblick" aria-labelledby="titel-ausblick">
+<div class="section-top"><p class="rubric">Ausblick</p><button type="button" class="chapter-play" data-time="477.289" aria-label="Ausblick auf das nächste Kapitel – Der Aufbruch ins Platin-Zeitalter ab hier anhören" hidden><svg class="icon"><use href="#headphones"/></svg>Ab hier anhören</button></div>
+<h2 id="titel-ausblick">Ausblick auf das nächste Kapitel<small><span class="sr"> – </span>Der Aufbruch ins Platin-Zeitalter</small></h2>
+<p>Wenn sich im kommenden Winter das nächste Kapitel unserer Reisebeschreibung öffnet, weicht der Nebel fremder Halbleiter-Orakel dem klaren Glanz eines edlen Metalls. Lange Zeit war Platin für schlanke Temperaturmessketten ein ferner Traum geblieben. Zu groß und zu teuer war der Aufwand für deren Messung. Und doch, während wir noch mit dem Flickenteppich aus Dallas rangen, schrumpften hochpräzise Analog-Digital-Wandler auf winzige Maße zusammen – feinfühlig genug, um direkt in jedem digitalen Messknoten unserer schlanken <strong>2Wire-Thermistor-Strings</strong> an der Seite von echten <strong>Pt100-Elementen</strong> ihren Dienst anzutreten<sup>[<a href="#quelle-10" aria-label="Quelle 10">10</a>]</sup>.</p>
+<p>Damit kehrte die Herrschaft über die Messkette endlich in unsere eigenen Hände zurück. Die Kalibrierung bleibt direkt am einzelnen Messpunkt gespeichert, und der temperaturabhängige Widerstand von Platin folgt einer wohlbekannten, normierten Kennlinie statt undokumentierten Silizium-Revisionen<sup>[<a href="#quelle-10" aria-label="Quelle 10">10</a>]</sup>. Anregungsstrom, Messdauer und Eigenerwärmung liegen nicht mehr in einer fremden Blackbox, sondern in unserer Kontrolle. Zwar ist auch Platin nicht gänzlich frei von Drift, doch die physikalischen Zusammenhänge sind offen, glasklar und jederzeit überprüfbar – genau das rechte Rüstzeug für unsere nächste Expedition hinaus in Frost und Schnee.</p>
+</section>
+<section id="quellen" aria-labelledby="titel-quellen">
+<div class="section-top"><p class="rubric">Anhang</p></div>
+<h2 id="titel-quellen">Quellen und Literatur</h2>
+<ol type="1">
+<li id="quelle-1"><strong>Dallas Semiconductor (2000):</strong> <em>Weather Station Posting</em>, 07.03.2000, S. 1–6.<br />
+<a href="https://www.digitemp.com/docs/ds1820-report.pdf">https://www.digitemp.com/docs/ds1820-report.pdf</a></li>
+<li id="quelle-2"><strong>Maxim Integrated / Analog Devices (2009):</strong> <em>AN4377: Comparison of the DS18B20 and DS18S20 1-Wire Digital Thermometers</em>, 18.03.2009.<br />
+<a href="https://www.analog.com/en/resources/design-notes/1wire-protocol-pdf-of-ds18s20-vs-ds18b20-digital-themormeters.html">https://www.analog.com/en/resources/design-notes/1wire-protocol-pdf-of-ds18s20-vs-ds18b20-digital-themormeters.html</a></li>
+<li id="quelle-3"><strong>Dallas/Maxim (2004):</strong> <em>AN247: DS18x20 EEPROM Corruption Issue</em> (Archivkopie).<br />
+<a href="https://www.mikrocontroller.net/attachment/597497/AN247.pdf">https://www.mikrocontroller.net/attachment/597497/AN247.pdf</a></li>
+<li id="quelle-4"><strong>Analog Devices / Maxim:</strong> <em>FAQ zur Korrektur des EEPROM-Fehlers in Revision C4</em>.<br />
+<a href="https://ez.analog.com/dsp/otherdsp/a/documents/do19740/does-the-c4-revision-of-the-ds18b20-need-trim-calibration-as-described-in-an247">https://ez.analog.com/dsp/otherdsp/a/documents/do19740/does-the-c4-revision-of-the-ds18b20-need-trim-calibration-as-described-in-an247</a></li>
+<li id="quelle-5"><strong>Maxim Integrated / Analog Devices (2019):</strong> <em>DS18B20 – Programmable Resolution 1-Wire Digital Thermometer</em>, Datenblatt Rev. 6.<br />
+<a href="https://www.analog.com/media/en/technical-documentation/data-sheets/ds18b20.pdf">https://www.analog.com/media/en/technical-documentation/data-sheets/ds18b20.pdf</a></li>
+<li id="quelle-6"><strong>Suchkova, L. I., Hussein, H. M., Yakunin, M. A., &amp; Yakunin, A. G. (2015):</strong> <em>Study of long-term stability parameters of thermal sensors DS18B20</em>, Доклады ТУСУРа (Proceedings of TUSUR), Nr. 1 (35), März 2015, S. 46.</li>
+<li id="quelle-7"><strong>Petrich, C., Sæther, I., Dang, N. P., Kleven, Ø., &amp; O’Sadnick, M. (2020):</strong> <em>A Note on Remote Temperature Measurements with DS18B20 Digital Sensors</em>, 25th IAHR International Symposium on Ice, Trondheim, 23.–25. November 2020.<br />
+<a href="https://www.sintef.no/en/publications/publication/1856736/">https://www.sintef.no/en/publications/publication/1856736/</a> | <a href="https://hdl.handle.net/11250/2716073">https://hdl.handle.net/11250/2716073</a></li>
+<li id="quelle-8"><strong>Petrich, C. (2019–2024):</strong> <em>counterfeit_DS18B20 – How to tell original from fake DS18B20 temperature sensors</em> (Projektbericht / GitHub-Repository).<br />
+<a href="https://github.com/cpetrich/counterfeit_DS18B20">https://github.com/cpetrich/counterfeit_DS18B20</a></li>
+<li id="quelle-9"><strong>joembedded.de:</strong> <em>The Good, the Bad and the Ugly</em> (Hintergrundartikel).<br />
+<a href="https://joembedded.de/?p=135">https://joembedded.de/?p=135</a></li>
+<li id="quelle-10"><strong><a href="https://geo-precision.com">GEOprecision GmbH</a>:</strong> <em>Digital Thermistor Strings &amp; Sensor Chains (2Wire-System, Pt100/Pt1000)</em>.<br />
+<a href="https://thermistor-string.com/">https://thermistor-string.com/</a></li>
+</ol>
+</section>
+        </article>
+      </div>
+    </div>
+  </main>
+  <footer><div class="wrap"><span><img src="assets/signet.svg" width="22" height="22" alt="">Winterarchiv · <a href="https://geo-precision.com">GEOprecision</a></span><a href="#anfang">Zum Seitenanfang ↑</a></div></footer>
+</body>
+</html>

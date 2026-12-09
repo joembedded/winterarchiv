@@ -1,0 +1,135 @@
+[
+  {
+    "datei": "01-dallas-a-travellers-tale-446cd13255.mp3",
+    "sprechtext": "Dallas – A Traveller’s Tale.",
+    "pause_davor": 0,
+    "start": 0.0,
+    "dauer": 1.957
+  },
+  {
+    "datei": "02-a-winter-chronicle-of-thirty-51d4d50394.mp3",
+    "sprechtext": "A winter chronicle of thirty years spent crafting temperature sensor strings.",
+    "pause_davor": 1.15,
+    "start": 3.107,
+    "dauer": 4.907
+  },
+  {
+    "datei": "03-this-account-comes-to-you-120e280867.mp3",
+    "sprechtext": "This account comes to you in an unusual guise, though it rests on careful research. May you find as much pleasure as discovery in the science of this tale. Yours, the chronicler of the Winter Archive.",
+    "pause_davor": 1.15,
+    "start": 9.163,
+    "dauer": 13.97
+  },
+  {
+    "datei": "04-some-thirty-winters-ago-in-7a93913335.mp3",
+    "sprechtext": "Some thirty winters ago, in the workshops of GEOprecision, our guild of temperature sensor string makers, measuring the cold was still a laborious craft. Deep in permafrost boreholes, beneath glaciers, in lakes and in dykes, we set out to coax the Earth's temperature profile from it, layer by layer. For years we had worked with heavy analogue cables whose faint signals had to contend with line resistance and corroded contacts. Then one day a small, unassuming traveller in a black cloak stepped up to our winter campfire. He would be our companion for decades. As in the old legends of the borderlands, the journey would prove to be an epic with three faces: The Good, the Bad and the Ugly.",
+    "pause_davor": 2.2,
+    "start": 25.333,
+    "dauer": 46.629
+  },
+  {
+    "datei": "05-the-good-the-ingenious-outsider-9d583819c0.mp3",
+    "sprechtext": "The Good – The Ingenious Outsider.",
+    "pause_davor": 2.2,
+    "start": 74.162,
+    "dauer": 3.273
+  },
+  {
+    "datei": "06-in-the-beginning-there-was-86a0e85743.mp3",
+    "sprechtext": "In the beginning there was the good, and its name was D S eighteen twenty. This ingenious outsider came from a distant crystal forge, the house of Dallas Semiconductor, and broke the old rules with an elegance all its own. Where once we had whispered analogue voltages down endless lengths of cable, the newcomer needed only a single strand for data, the one-wire bus. Within its own crystal heart it stamped the temperature into digital characters that held their meaning. Neither a long cable nor a weathered connector could distort its message.",
+    "pause_davor": 1.15,
+    "start": 78.585,
+    "dauer": 36.237
+  },
+  {
+    "datei": "07-for-many-happy-winters-the-ae10448403.mp3",
+    "sprechtext": "For many happy winters the little D S eighteen twenty went out with us into the ice and frost, and served us splendidly. Even the learned chroniclers of faraway Siberia, researchers at TUSUR, recorded its achievements in a study lasting more than two years. Throughout those months, the readings of two sensors placed close together stayed within three increments of the last digit of each other, while their systematic error held steady. Our modest traveller proved its worth as a precision instrument, with a deviation of less than zero point one degrees Celsius, well inside the cautious zero point five degrees Celsius quoted by its makers. A golden age seemed to have begun.",
+    "pause_davor": 1.15,
+    "start": 115.972,
+    "dauer": 44.588
+  },
+  {
+    "datei": "08-the-bad-cracks-in-the-89d0af3a7d.mp3",
+    "sprechtext": "The Bad – Cracks in the Crystal and a Patchwork of Parts.",
+    "pause_davor": 2.2,
+    "start": 162.76,
+    "dauer": 4.245
+  },
+  {
+    "datei": "09-every-long-winter-march-eventually-90c641cf8c.mp3",
+    "sprechtext": "Every long winter march eventually reveals the failings of one's companions. Almost unnoticed, the bad crept into our chronicles. Individual sensors began to stray. Their accuracy came into question, and in our workshops the hunt for clues began in earnest.",
+    "pause_davor": 1.15,
+    "start": 168.155,
+    "dauer": 17.658
+  },
+  {
+    "datei": "10-was-there-some-hidden-fire-d4f82d439d.mp3",
+    "sprechtext": "Was there some hidden fire within these little fellows that led them astray? We could not put the question of self-heating to rest. A thought experiment gave our suspicions shape. Imagine a single, perfectly insulated cubic centimetre of water at one degree Celsius. Once every thirty seconds a sensor wakes for a second and gives off roughly four milliwatts, typically drawing one milliamp to one point five milliamps at three point six volts. Little by little it warms the very water whose temperature it is meant to report. Later work in the Arctic ice confirmed the clue. When queried every second, the chip warmed itself by as much as zero point zero six degrees Celsius. Only with ten seconds between readings did it keep a cool head again.",
+    "pause_davor": 1.15,
+    "start": 186.963,
+    "dauer": 50.751
+  },
+  {
+    "datei": "11-soon-we-uncovered-a-more-302b77370d.mp3",
+    "sprechtext": "Soon we uncovered a more uncomfortable truth. The trusty companion we thought we knew was a patchwork of changing forms. After about a decade its siblings, the D S eighteen S twenty and the D S eighteen B twenty, had taken its place. They spoke the same one-wire tongue, yet each carried an entirely new heart. In a remarkably candid letter, the house of Dallas had explained why the original had to go. Mechanical stress in the silicon put its oscillators out of tune. Moisture and the heat of soldering ovens could throw off its inner compass, and a logic error could make its readings jump.",
+    "pause_davor": 1.15,
+    "start": 238.864,
+    "dauer": 36.122
+  },
+  {
+    "datei": "12-the-successors-now-used-a-648eb1fecb.mp3",
+    "sprechtext": "The successors now used a bandgap circuit and a sigma-delta converter. Our shelves filled with fresh scrolls and application notes. The quiet was deceptive. Application note A N two forty-seven recorded a new apparition. A revision B seven sensor could lose its calibration data at power-up and, in extreme cases, give wildly implausible readings. Only revision C four finally broke that spell. Some changes found their way into the annals. Others stayed in the dark. From the autumn of twenty sixteen, the hidden Trim two calibration values in genuine D S eighteen B twenty sensors suddenly changed, although their cases still bore the familiar rune “C four”.",
+    "pause_davor": 1.15,
+    "start": 276.136,
+    "dauer": 49.551
+  },
+  {
+    "datei": "13-the-ugly-a-shadow-army-583857f1f5.mp3",
+    "sprechtext": "The Ugly – A Shadow Army of Doubles.",
+    "pause_davor": 2.2,
+    "start": 327.887,
+    "dauer": 3.468
+  },
+  {
+    "datei": "14-as-if-the-family-were-58ae61e263.mp3",
+    "sprechtext": "As if the family were not tangled enough, shadowy figures appeared from the east: the ugly. The trade routes brought a flood of clones from China to market. They wore the names of the genuine family like stolen coats of arms, though their cases often bore a plain printed label in place of fine laser lettering. One persistent chronicler cracked open more than a thousand of these creatures and uncovered a hidden realm of over seven families of clones. In parasite-power mode some dragged the data line down. Others littered the measurements with noise and errors.",
+    "pause_davor": 1.15,
+    "start": 332.505,
+    "dauer": 35.99
+  },
+  {
+    "datei": "15-by-about-twenty-seventeen-those-26e0b54058.mp3",
+    "sprechtext": "By about twenty seventeen, those of us in the workshops of GEOprecision felt that this tale had grown too tangled to follow and the stakes too high. So many invisible revisions, so many doubles, so many secrets beneath a little black cloak with three silver legs. We looked back with gratitude on all those winters together and bid our companions farewell.",
+    "pause_davor": 1.15,
+    "start": 369.645,
+    "dauer": 26.702
+  },
+  {
+    "datei": "16-here-our-journey-with-the-35b0519b6d.mp3",
+    "sprechtext": "Here our journey with the companions from the house of Dallas came to an end. We have taken a different road, and our eyes are on a new destination: platinum.",
+    "pause_davor": 1.15,
+    "start": 397.498,
+    "dauer": 9.914
+  },
+  {
+    "datei": "17-a-glimpse-of-the-next-383ecb806a.mp3",
+    "sprechtext": "A Glimpse of the Next Chapter – The Dawn of the Platinum Age.",
+    "pause_davor": 2.2,
+    "start": 409.611,
+    "dauer": 4.04
+  },
+  {
+    "datei": "18-when-the-next-chapter-of-e5b330cb10.mp3",
+    "sprechtext": "When the next chapter of our travels opens in the coming winter, the mist around those distant semiconductor oracles will lift to reveal the clear gleam of a noble metal. For years platinum had been a distant dream for slender temperature sensor strings. Measuring it took too much equipment and cost too much. Yet even as we were wrestling with the Dallas patchwork, high-precision analogue-to-digital converters were growing smaller. They had become tiny enough, and sensitive enough, to serve alongside genuine P T one hundred elements at every digital measuring node in our slender two-wire thermistor strings.",
+    "pause_davor": 1.15,
+    "start": 414.801,
+    "dauer": 40.538
+  },
+  {
+    "datei": "19-with-that-control-of-the-c82b408a64.mp3",
+    "sprechtext": "With that, control of the sensor string passed back into our hands. Each measuring point holds its own calibration data. The electrical resistance of platinum follows a familiar, standardised curve as its temperature changes, and we can read that curve without having to unravel undocumented revisions to the silicon. The excitation current, the measurement time and the self-heating are now ours to control. Platinum too can drift. But the physics is out in the open, clear and there for us to check whenever we choose. Just the equipment we need for our next expedition into the frost and snow.",
+    "pause_davor": 1.15,
+    "start": 456.49,
+    "dauer": 39.041
+  }
+]

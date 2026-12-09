@@ -1,0 +1,135 @@
+[
+  {
+    "datei": "01-dallas-eine-reisebeschreibung-14e8c58155.mp3",
+    "sprechtext": "Dallas – Eine Reisebeschreibung.",
+    "pause_davor": 0,
+    "start": 0.0,
+    "dauer": 1.961
+  },
+  {
+    "datei": "02-eine-winterliche-chronik-aus-dreissig-d334b425fd.mp3",
+    "sprechtext": "Eine winterliche Chronik aus dreißig Jahren Messketten-Schmiedekunst.",
+    "pause_davor": 1.15,
+    "start": 3.111,
+    "dauer": 5.043
+  },
+  {
+    "datei": "03-in-ungewohnter-gestalt-tritt-dieser-0dcb79b8cd.mp3",
+    "sprechtext": "In ungewohnter Gestalt tritt dieser Bericht vor euch, doch ruht er auf strenger Recherche. Ein besonderes wissenschaftliches Informationserlebnis wünscht euch: euer Chronist vom Winter-Archiv.",
+    "pause_davor": 1.15,
+    "start": 9.304,
+    "dauer": 15.245
+  },
+  {
+    "datei": "04-vor-etwa-dreissig-wintern-in-927d5ffd25.mp3",
+    "sprechtext": "Vor etwa dreißig Wintern, in den Werkstätten von GEOprecision, unserer Gilde der Temperaturmessketten-Schmiede, war das Messen der Kälte noch ein mühsames Handwerk. Tief in Permafrost-Bohrlöchern, unter Gletschern, in Seen und Deichen galt es, der Erde Schicht für Schicht ihre feinsten Temperaturprofile zu entreißen. Lange Zeit hatten schwere analoge Leitungen das Bild bestimmt, auf denen schwache Signale gegen Leitungswiderstände und korrodierte Kontakte kämpfen mussten. Doch dann trat ein kleiner, unscheinbarer Wanderer in schwarzem Gewand an unser winterliches Lagerfeuer – ein Gefährte, der unsere Arbeit für Jahrzehnte prägen sollte. Wie in den großen Legenden der Grenzlande entpuppte sich diese Reise jedoch nicht als geradliniges Märchen, sondern als ein Epos mit drei Gesichtern: The Good, The Bad and The Ugly.",
+    "pause_davor": 2.2,
+    "start": 26.749,
+    "dauer": 56.615
+  },
+  {
+    "datei": "05-the-good-der-geniale-aussenseiter-cfaa1f481a.mp3",
+    "sprechtext": "The Good – Der geniale Außenseiter.",
+    "pause_davor": 2.2,
+    "start": 85.565,
+    "dauer": 3.068
+  },
+  {
+    "datei": "06-am-anfang-stand-das-gute-1bc4dce1c6.mp3",
+    "sprechtext": "Am Anfang stand das Gute, und sein Name war D S achtzehn zwanzig. Ein genialer Außenseiter aus einer fernen Kristallschmiede, dem Hause „Dallas Semiconductor“, der mit kühner Eleganz die alten Regeln brach. Statt analoge Spannungen über endlose Kabel zu flüstern, kam er mit einem einzigen Datenfaden aus – dem One Wire-Bus – und prägte die Temperatur noch in seinem eigenen Kristallherzen in unverfälschbare digitale Zeichen. Keine Kabellänge und kein rauer Steckkontakt konnten seiner Botschaft mehr etwas anhaben.",
+    "pause_davor": 1.15,
+    "start": 89.783,
+    "dauer": 39.088
+  },
+  {
+    "datei": "07-viele-gluckliche-winter-lang-begleitete-d800cb80e8.mp3",
+    "sprechtext": "Viele glückliche Winter lang begleitete uns der kleine D S achtzehn zwanzig hinaus in Frost und Eis, und wir fuhren glänzende Erfolge mit ihm ein. Selbst die gelehrten Chronisten aus dem tiefen Sibirien – die Forscher der fernen TUSUR-Akademie – setzten dem Gefährten in einer über zweijährigen Langzeitstudie ein Denkmal. Zwei dicht beieinander liegende Sensoren wichen über all die Monate hinweg nicht mehr als die letzten drei winzigen Ziffernschritte voneinander ab, während ihr systematischer Fehler unbeirrt verharrte. So taugte der bescheidene Wanderer als echtes Präzisionsinstrument mit unter null Komma eins Grad Celsius Abweichung – weit feiner als die vorsichtigen null Komma fünf Grad Celsius seiner Schöpfer. Eine goldene Zeit schien angebrochen.",
+    "pause_davor": 1.15,
+    "start": 130.021,
+    "dauer": 53.815
+  },
+  {
+    "datei": "08-the-bad-risse-im-kristall-69869ca48e.mp3",
+    "sprechtext": "The Bad – Risse im Kristall und ein Flickenteppich.",
+    "pause_davor": 2.2,
+    "start": 186.036,
+    "dauer": 4.925
+  },
+  {
+    "datei": "09-doch-jeder-lange-wintermarsch-offenbart-fdc62853a0.mp3",
+    "sprechtext": "Doch jeder lange Wintermarsch offenbart irgendwann die Schattenseiten der Weggefährten. Unmerklich schlich sich The Bad in unsere Chroniken ein. Einzelne Sensoren begannen auszureißen, ihre Genauigkeit geriet ins Zwielicht, und in unseren Werkstätten entbrannte eine fieberhafte Spurensuche.",
+    "pause_davor": 1.15,
+    "start": 192.111,
+    "dauer": 23.476
+  },
+  {
+    "datei": "10-war-es-ein-verborgenes-inneres-dfdfbec58d.mp3",
+    "sprechtext": "War es ein verborgenes inneres Feuer, das die kleinen Gesellen in die Irre führte? Die Frage der Eigenerwärmung ließ uns nicht mehr ruhen. Ein Gedankenexperiment machte den Verdacht greifbar: In einem einzelnen, ideal isolierten Kubikzentimeter Wasser bei einem Grad Celsius erwärmt ein Sensor, der alle dreißig Sekunden für eine Sekunde erwacht und rund vier Milliwatt abgibt (bei typisch einem Milliampere bis eins Komma fünf Milliampere an drei Komma sechs Volt), allmählich genau jene Kälte, die er unverfälscht bezeugen sollte. Spätere Untersuchungen im arktischen Eis bestätigten die Spur: Bei rastloser Abfrage im Sekundentakt heizte sich der Chip um bis zu null Komma null sechs Grad Celsius selbst auf und bewahrte erst bei zehn Sekunden Ruhepause wieder kühlen Kopf.",
+    "pause_davor": 1.15,
+    "start": 216.737,
+    "dauer": 55.942
+  },
+  {
+    "datei": "11-aber-bald-erkannten-wir-eine-22592f209a.mp3",
+    "sprechtext": "Aber bald erkannten wir eine noch unbequemere Wahrheit: Unser treuer Begleiter war in Wirklichkeit kein einzelner Gefährte, sondern ein Flickenteppich aus wandelnden Gestalten. Und nach rund einem Jahrzehnt hatten seine Geschwister D S achtzehn S zwanzig und D S achtzehn B zwanzig seinen Platz eingenommen – sie sprachen zwar dieselbe One Wire-Zunge, trugen aber ein völlig neues Herz in sich. In einem ungewöhnlich offenen Sendschreiben hatte das Haus Dallas enthüllt, weshalb der Urvater weichen musste: Mechanische Spannungen im Silizium verzerrten seine Oszillatoren; Feuchtigkeit und die Hitze der Lötöfen konnten seinen inneren Kompass verstellen, ein Logikfehler ermöglichte plötzliche Sprünge.",
+    "pause_davor": 1.15,
+    "start": 273.829,
+    "dauer": 50.145
+  },
+  {
+    "datei": "12-fortan-arbeiteten-die-nachfolger-mit-9e33c461ee.mp3",
+    "sprechtext": "Fortan arbeiteten die Nachfolger mit einer Bandabstands-Schaltung und einem Sigma-Delta-Wandler. Immer mehr Pergamente und Applikationsschriften füllten unsere Regale – doch die Ruhe trügte. Die Schrift A N zweihundertsiebenundvierzig verzeichnete einen neuen Spuk: In der Revision B sieben konnte der Sensor beim Einschalten seine Kalibrierdaten verlieren und im Extremfall irre Werte verkünden – ein Fluch, der erst mit Revision C vier gebannt wurde. Und während manches offen in die Annalen einging, blieb anderes im Dunkeln: Ab dem Herbst zweitausendsechzehn veränderten sich bei originalen D S achtzehn B zwanzig plötzlich die verborgenen Trim zwei-Abgleichwerte, obwohl außen noch immer dieselbe vertraute Rune „C vier“ prangte.",
+    "pause_davor": 1.15,
+    "start": 325.124,
+    "dauer": 50.048
+  },
+  {
+    "datei": "13-the-ugly-die-schattenarmee-der-72cb01874f.mp3",
+    "sprechtext": "The Ugly – Die Schattenarmee der Doppelgänger.",
+    "pause_davor": 2.2,
+    "start": 377.372,
+    "dauer": 4.13
+  },
+  {
+    "datei": "14-als-ware-die-sippe-nicht-b9fba414d8.mp3",
+    "sprechtext": "Als wäre die Sippe nicht längst verworren genug gewesen, tauchten schließlich dunkle Gestalten aus dem Osten auf – The Ugly. Über die Handelswege strömte eine Flut von Klonen aus dem Reich der Mitte auf den Markt. Sie trugen die Namen der echten Sippe wie geraubte Wappen, doch oft nur bloßer Aufdruck statt feiner Laser-Inschrift zierte ihre Hüllen. Ein beharrlicher Chronist brach über tausend dieser Wesen auf und legte ein Schattenreich aus über sieben Klon-Familien frei. Manche zogen im parasitären Betrieb die Datenleitung in den Abgrund, andere übersäten Messreihen mit Rauschen und Fehlern.",
+    "pause_davor": 1.15,
+    "start": 382.652,
+    "dauer": 48.066
+  },
+  {
+    "datei": "15-um-das-jahr-zweitausendsiebzehn-befanden-b9e7b36bb5.mp3",
+    "sprechtext": "Um das Jahr zweitausendsiebzehn befanden die Werkstätten von GEOprecision diese Geschichte endgültig zu unübersichtlich, zu verworren und zu kritisch geworden. Zu viele unsichtbare Revisionen, zu viele Doppelgänger, zu viele Geheimnisse unter einem kleinen schwarzen Mäntelchen mit drei silbernen Beinchen. Wir blickten ein letztes Mal dankbar auf die vielen Winter zurück – und verabschiedeten uns von den Gefährten.",
+    "pause_davor": 1.15,
+    "start": 431.868,
+    "dauer": 28.127
+  },
+  {
+    "datei": "16-und-hier-endete-unsere-gemeinsame-91cdd0344d.mp3",
+    "sprechtext": "Und hier endete unsere gemeinsame Reise mit den Gefährten aus dem Hause Dallas. Und wir sind nun umgestiegen und blicken auf zu neuen Zielen, zu Platin.",
+    "pause_davor": 1.15,
+    "start": 461.145,
+    "dauer": 13.944
+  },
+  {
+    "datei": "17-ausblick-auf-das-nachste-kapitel-8a2b6194b3.mp3",
+    "sprechtext": "Ausblick auf das nächste Kapitel – Der Aufbruch ins Platin-Zeitalter.",
+    "pause_davor": 2.2,
+    "start": 477.289,
+    "dauer": 5.492
+  },
+  {
+    "datei": "18-wenn-sich-im-kommenden-winter-1b7d128a39.mp3",
+    "sprechtext": "Wenn sich im kommenden Winter das nächste Kapitel unserer Reisebeschreibung öffnet, weicht der Nebel fremder Halbleiter-Orakel dem klaren Glanz eines edlen Metalls. Lange Zeit war Platin für schlanke Temperaturmessketten ein ferner Traum geblieben. Zu groß und zu teuer war der Aufwand für deren Messung. Und doch, während wir noch mit dem Flickenteppich aus Dallas rangen, schrumpften hochpräzise Analog-Digital-Wandler auf winzige Maße zusammen – feinfühlig genug, um direkt in jedem digitalen Messknoten unserer schlanken Two Wire-Thermistor-Strings an der Seite von echten P T hundert-Elementen ihren Dienst anzutreten.",
+    "pause_davor": 1.15,
+    "start": 483.931,
+    "dauer": 45.676
+  },
+  {
+    "datei": "19-damit-kehrte-die-herrschaft-uber-b17fe69567.mp3",
+    "sprechtext": "Damit kehrte die Herrschaft über die Messkette endlich in unsere eigenen Hände zurück. Die Kalibrierung bleibt direkt am einzelnen Messpunkt gespeichert, und der temperaturabhängige Widerstand von Platin folgt einer wohlbekannten, normierten Kennlinie statt undokumentierten Silizium-Revisionen. Anregungsstrom, Messdauer und Eigenerwärmung liegen nicht mehr in einer fremden Blackbox, sondern in unserer Kontrolle. Zwar ist auch Platin nicht gänzlich frei von Drift, doch die physikalischen Zusammenhänge sind offen, glasklar und jederzeit überprüfbar – genau das rechte Rüstzeug für unsere nächste Expedition hinaus in Frost und Schnee.",
+    "pause_davor": 1.15,
+    "start": 530.757,
+    "dauer": 42.963
+  }
+]
