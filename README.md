@@ -10,7 +10,9 @@ Die [deutsche Fassung](https://flexgate.org/winterarchiv/) und die [englische Fa
 
 ## Öffnen und veröffentlichen
 
-Die Seiten lassen sich direkt als Dateien oder über XAMPP aufrufen: [deutsche Fassung](http://localhost/wrk/winterarchiv/), [englische Fassung](http://localhost/wrk/winterarchiv/en.html). Zur Veröffentlichung `index.html`, `en.html` und den gesamten Ordner `assets/` gemeinsam ins gewünschte Archivverzeichnis kopieren. Die deutsche Navigation der Hauptwebsite kann dort auf `index.html` verweisen, die englische auf `en.html`. Alle lokalen Pfade sind relativ. Beide MP3s werden vorproduziert und vom Webserver ausgeliefert.
+Die Seiten lassen sich direkt als Dateien oder über XAMPP öffnen ([deutsche Fassung](http://localhost/wrk/winterarchiv/), [englische Fassung](http://localhost/wrk/winterarchiv/en.html)). Zur Veröffentlichung `index.html`, `en.html`, `sitemap.xml` und den Ordner `assets/` nach `https://flexgate.org/winterarchiv/` kopieren. Beide MP3s werden vorproduziert und vom Webserver ausgeliefert.
+
+Die Datei [deploy/robots.txt](deploy/robots.txt) gehört ins Stammverzeichnis von `flexgate.org`. Sie gibt das Winterarchiv für Crawler frei und verweist auf die Sitemap. Bei einem Umzug die absoluten URLs in beiden HTML-Köpfen, der Sitemap und der robots.txt anpassen.
 
 ## Hörfassung
 
